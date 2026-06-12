@@ -1,0 +1,62 @@
+import json
+import random
+
+# Upgraded database with full metadata
+INTENT_ENGINE = {
+    "Left": {
+        "action": "PLAY_SONG",
+        "genre": "Mass",
+        "playlist": "Allu Arjun Hits",
+        "songs": [
+            {"title": "Buttabomma", "artist": "Armaan Malik", "url": "https://www.jiosaavn.com/song/buttabomma/EQoHBBhhe0M"},
+            {"title": "Top Lesi Poddi", "artist": "Sagar", "url": "https://www.jiosaavn.com/song/top-lesi-poddi/CF1dczMAeAY"}
+        ]
+    },
+    "Pull": {
+        "action": "PLAY_MOOD",
+        "genre": "Cinematic Orchestral",
+        "playlist": "Epic Climax Anthems",
+        "songs": [
+            {"title": "The Avengers", "artist": "Alan Silvestri", "url": "https://www.jiosaavn.com/song/the-avengers/FwRfWhRfeXI"},
+            {"title": "Baahubali Theme", "artist": "M.M. Keeravani", "url": "https://www.jiosaavn.com/song/dheevara/ExkEBAUDeFk"}
+        ]
+    }
+}
+
+def generate_synaptimesh_payload(command, confidence, sample_id):
+    """Generates production-grade JSON with full metadata and direct URL"""
+    
+    mapping = INTENT_ENGINE.get(command, INTENT_ENGINE["Left"])
+    selected_song_data = random.choice(mapping["songs"])
+    
+    payload = {
+        "sample_id": sample_id,
+        "command": command,
+        "confidence": round(confidence, 4),
+        "intent": {
+            "action": mapping["action"],
+            "category": "Music"
+        },
+        "recommendation": {
+            "playlist": mapping["playlist"],
+            "song": selected_song_data["title"],
+            "artist": selected_song_data["artist"],
+            "genre": mapping["genre"],
+            "url": selected_song_data["url"],
+            "source": "JioSaavn Direct URL",
+            "selection_method": "Randomized_Direct_Link"
+        },
+        "execution": {
+            "status": "Ready",
+            "player": "JioSaavn Selenium"
+        }
+    }
+    
+    with open("synaptimesh_intent.json", "w") as json_file:
+        json.dump(payload, json_file, indent=2)
+        
+    return payload
+
+# Fire the payload
+generate_synaptimesh_payload(command="Left", confidence=0.9686, sample_id=91)
+print("Enterprise JSON payload generated.")

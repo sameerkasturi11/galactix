@@ -1,0 +1,206 @@
+[
+    {
+        "Command": "Neutral",
+        "Start": 0.0,
+        "End": 3.0,
+        "Duration": 3.0
+    },
+    {
+        "Command": "Push",
+        "Start": 3.0,
+        "End": 7.0,
+        "Duration": 4.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 7.0,
+        "End": 9.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Drop",
+        "Start": 9.0,
+        "End": 15.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 15.0,
+        "End": 16.0,
+        "Duration": 1.0
+    },
+    {
+        "Command": "Drop",
+        "Start": 16.0,
+        "End": 22.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 22.0,
+        "End": 23.5,
+        "Duration": 1.5
+    },
+    {
+        "Command": "Push",
+        "Start": 23.5,
+        "End": 28.0,
+        "Duration": 4.5
+    },
+    {
+        "Command": "Neutral",
+        "Start": 28.0,
+        "End": 30.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Lift",
+        "Start": 30.0,
+        "End": 36.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 36.0,
+        "End": 38.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Push",
+        "Start": 38.0,
+        "End": 42.5,
+        "Duration": 4.5
+    },
+    {
+        "Command": "Neutral",
+        "Start": 42.5,
+        "End": 44.0,
+        "Duration": 1.5
+    },
+    {
+        "Command": "Left",
+        "Start": 44.0,
+        "End": 50.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 50.0,
+        "End": 52.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Right",
+        "Start": 52.0,
+        "End": 56.0,
+        "Duration": 4.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 56.0,
+        "End": 58.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Lift",
+        "Start": 58.0,
+        "End": 64.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 64.0,
+        "End": 66.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Push",
+        "Start": 66.0,
+        "End": 70.0,
+        "Duration": 4.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 70.0,
+        "End": 72.5,
+        "Duration": 2.5
+    },
+    {
+        "Command": "Drop",
+        "Start": 72.5,
+        "End": 78.0,
+        "Duration": 5.5
+    },
+    {
+        "Command": "Neutral",
+        "Start": 78.0,
+        "End": 80.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Pull",
+        "Start": 80.0,
+        "End": 84.0,
+        "Duration": 4.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 84.0,
+        "End": 86.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Drop",
+        "Start": 86.0,
+        "End": 92.0,
+        "Duration": 6.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 92.0,
+        "End": 94.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Right",
+        "Start": 94.0,
+        "End": 98.0,
+        "Duration": 4.0
+    },
+    {
+        "Command": "Neutral",
+        "Start": 98.0,
+        "End": 100.0,
+        "Duration": 2.0
+    },
+    {
+        "Command": "Drop",
+        "Start": 100.0,
+        "End": 106.5,
+        "Duration": 6.5
+    },
+    {
+        "Command": "Neutral",
+        "Start": 106.5,
+        "End": 108.0,
+        "Duration": 1.5
+    },
+    {
+        "Command": "Push",
+        "Start": 108.0,
+        "End": 112.5,
+        "Duration": 4.5
+    },
+    {
+        "Command": "Neutral",
+        "Start": 112.5,
+        "End": 115.5,
+        "Duration": 3.0
+    },
+    {
+        "Command": "Right",
+        "Start": 115.5,
+        "End": 118.5,
+        "Duration": 3.0
+    }
+]

@@ -1,0 +1,77 @@
+{
+    "model": "Calibrated SVM + PCA + StandardScaler + SimpleImputer",
+    "classes": {
+        "0": "REST",
+        "1": "LEFT_HAND",
+        "2": "RIGHT_HAND"
+    },
+    "threshold": 0.7,
+    "cooldown_seconds": 1.5,
+    "sample_interval_seconds": 0.5,
+    "short_hold_seconds": 1.0,
+    "long_hold_seconds": 2.0,
+    "sequence_window_seconds": 2.0,
+    "metrics": {
+        "cv_folds": 5,
+        "cv_scores": [
+            0.8177874186550976,
+            0.7960954446854663,
+            0.8091106290672451,
+            0.824295010845987,
+            0.8260869565217391
+        ],
+        "cv_mean_accuracy": 0.8146750919551071,
+        "test_accuracy": 0.8628472222222222,
+        "classification_report": {
+            "REST": {
+                "precision": 0.9010989010989011,
+                "recall": 0.8541666666666666,
+                "f1-score": 0.8770053475935828,
+                "support": 192.0
+            },
+            "LEFT_HAND": {
+                "precision": 0.8716577540106952,
+                "recall": 0.8489583333333334,
+                "f1-score": 0.8601583113456465,
+                "support": 192.0
+            },
+            "RIGHT_HAND": {
+                "precision": 0.821256038647343,
+                "recall": 0.8854166666666666,
+                "f1-score": 0.8521303258145363,
+                "support": 192.0
+            },
+            "accuracy": 0.8628472222222222,
+            "macro avg": {
+                "precision": 0.8646708979189798,
+                "recall": 0.8628472222222222,
+                "f1-score": 0.8630979949179217,
+                "support": 576.0
+            },
+            "weighted avg": {
+                "precision": 0.8646708979189798,
+                "recall": 0.8628472222222222,
+                "f1-score": 0.8630979949179218,
+                "support": 576.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                164,
+                12,
+                16
+            ],
+            [
+                8,
+                163,
+                21
+            ],
+            [
+                10,
+                12,
+                170
+            ]
+        ]
+    },
+    "results_file": "bci_results.json"
+}

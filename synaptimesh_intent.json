@@ -1,0 +1,11 @@
+{
+  "sample_id": 500,
+  "command": "Drop",
+  "recommendation": {
+    "target": "Devi Sri Prasad Pushpa Pushpa"
+  },
+  "execution": {
+    "status": "Ready",
+    "player": "JioSaavn Semantic Resolver"
+  }
+}

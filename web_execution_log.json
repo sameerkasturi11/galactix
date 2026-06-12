@@ -1,0 +1,10 @@
+[
+    {
+        "event": "Intent: Push",
+        "details": {
+            "confidence": 0.9926,
+            "action": "nexttrack,next track",
+            "status": "Success"
+        }
+    }
+]
