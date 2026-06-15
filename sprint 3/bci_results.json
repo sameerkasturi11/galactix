@@ -1,0 +1,182 @@
+[
+    {
+        "sample_id": 374,
+        "brain_state": "REST",
+        "confidence": 0.8517,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 402,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.8154,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 158,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7211,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 356,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.785,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 124,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.8011,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 516,
+        "brain_state": "REST",
+        "confidence": 0.8426,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 19,
+        "brain_state": "REST",
+        "confidence": 0.7876,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 560,
+        "brain_state": "REST",
+        "confidence": 0.86,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 103,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.7514,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 466,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7649,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 5,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.8236,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 249,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7964,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 425,
+        "brain_state": "REST",
+        "confidence": 0.8577,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 177,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7996,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 137,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.8518,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 217,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.7704,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 401,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7661,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 504,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.7894,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 430,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.7597,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 455,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.737,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 422,
+        "brain_state": "REST",
+        "confidence": 0.8741,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 344,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.8289,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 87,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7697,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 131,
+        "brain_state": "REST",
+        "confidence": 0.8686,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 178,
+        "brain_state": "LEFT_HAND",
+        "confidence": 0.734,
+        "jiosaavn_action": "NEXT TRACK"
+    },
+    {
+        "sample_id": 323,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7533,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 188,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.8326,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 70,
+        "brain_state": "REST",
+        "confidence": 0.7668,
+        "jiosaavn_action": "PLAY / PAUSE"
+    },
+    {
+        "sample_id": 292,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.7634,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    },
+    {
+        "sample_id": 147,
+        "brain_state": "RIGHT_HAND",
+        "confidence": 0.8532,
+        "jiosaavn_action": "PREVIOUS TRACK"
+    }
+]
